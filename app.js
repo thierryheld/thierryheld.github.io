@@ -7,86 +7,120 @@ const PORTFOLIO_CONFIG = {
 const PROJECTS = [
   {
     id: "rh-power-bi",
+    image: "assets/projetos/dashboard-rh.png",
     period: { pt: "abr. de 2026", en: "Apr 2026" },
     category: "People Analytics • Power BI",
     title: {
-      pt: "Dashboard de RH — Projeto de Estudo em Power BI",
-      en: "HR Analytics Dashboard — Power BI Study Project"
+      pt: "Dashboard de RH | Power BI",
+      en: "HR Analytics Dashboard | Power BI"
     },
     summary: {
-      pt: "Dashboard desenvolvido com foco em análise de indicadores de Recursos Humanos para praticar modelagem de dados, visualização e geração de insights orientados à decisão.",
-      en: "Dashboard built to analyze Human Resources KPIs, practicing dimensional data modeling, visualization, and decision-oriented storytelling."
+      pt: "Painel de indicadores de Recursos Humanos desenvolvido para praticar modelagem de dados, visualização e geração de insights.",
+      en: "Human Resources KPI dashboard built to practice data modeling, visualization, and insight generation."
     },
-    chartHeights: [42, 68, 54, 88, 61, 76],
-    chartLabel: { pt: "Indicadores de RH • Star Schema", en: "HR KPIs • Star Schema" },
+    highlight: {
+      pt: "Salários por colaborador, departamento e filial, faltas, demissões e gênero, com filtros dinâmicos.",
+      en: "Salaries by employee, department and branch, absences, terminations and gender, with dynamic filters."
+    },
+    sections: [],
     analyses: {
       pt: [
-        "Visão geral de salários por colaborador, identificando distribuição e discrepâncias",
-        "Análise de salários por departamento, destacando áreas com maior custo",
-        "Distribuição de salários e demissões por filial para identificar desvios regionais",
-        "Comparativo salarial entre filiais e distribuição de colaboradores por gênero",
-        "Filtros interativos e dinâmicos por colaborador, filial, departamento e idade"
+        "Visão geral de salários por colaborador, para identificar distribuição e discrepâncias",
+        "Salários por departamento, destacando as áreas de maior custo",
+        "Faltas e demissões por filial, para localizar possíveis problemas regionais",
+        "Comparativo de salário por filial",
+        "Distribuição de colaboradores por gênero",
+        "Filtros interativos por colaborador, filial, gênero, departamento, faltas e idade"
       ],
       en: [
-        "Employee salary overview highlighting distribution and outliers",
-        "Department-level salary breakdown identifying highest-cost areas",
-        "Branch-level distribution of salaries and turnover to spot regional patterns",
-        "Salary comparison across branches and workforce gender distribution",
-        "Dynamic interactive slicers by employee, branch, department, and age"
+        "Salary overview by employee to spot distribution and outliers",
+        "Salaries by department, highlighting the highest-cost areas",
+        "Absences and terminations by branch to locate regional issues",
+        "Salary comparison across branches",
+        "Workforce distribution by gender",
+        "Interactive filters by employee, branch, gender, department, absences and age"
       ]
     },
     learnings: {
       pt: [
-        "Construção de layout limpo e orientado à tomada de decisão (menos é mais)",
-        "Importância de contar uma história com dados, não apenas exibir gráficos",
-        "Apoio estratégico a RH: controle de custos, retenção e comportamento organizacional"
+        "Layout limpo e orientado à tomada de decisão (menos é mais)",
+        "Contar uma história com os dados, não apenas exibi-los",
+        "Apoio a decisões de RH: controle de custos, retenção de talentos e comportamento organizacional"
       ],
       en: [
-        "Designing clean, decision-oriented layouts ('less is more')",
-        "Storytelling with data rather than simply displaying isolated charts",
-        "Supporting strategic HR decisions on cost control, retention, and org behavior"
+        "Clean, decision-oriented layout (less is more)",
+        "Telling a story with data instead of just displaying it",
+        "Supporting HR decisions: cost control, talent retention and organizational behavior"
       ]
     },
-    tags: ["Power BI", "DAX", "Power Query", "Star Schema", "Métricas de RH"],
+    tags: ["Power BI", "Power Query", "DAX", "Métricas de RH"],
     repoUrl: "https://github.com/thierryheld"
   },
   {
     id: "trafego-pago-power-bi",
-    period: { pt: "Projeto de BI", en: "BI Project" },
+    image: "assets/projetos/dashboard-trafego-pago.png",
+    period: { pt: "Projeto para cliente", en: "Client project" },
     category: "Marketing Analytics • Power BI",
     title: {
-      pt: "Dashboard de Performance — Tráfego Pago | Power BI",
+      pt: "Dashboard de Performance de Tráfego Pago | Power BI",
       en: "Paid Media Performance Dashboard | Power BI"
     },
     summary: {
-      pt: "Dashboard desenvolvido para monitoramento de campanhas de mídia paga, estruturando tratamento de dados e visualização de indicadores de performance.",
-      en: "Dashboard built for monitoring paid media campaigns, combining data cleaning and structured performance KPI visualization."
+      pt: "Monitoramento de campanhas de Meta Ads de um cliente de arquitetura e design de interiores, reunindo as métricas de performance em um único painel para orientar decisões de verba e estratégia.",
+      en: "Meta Ads campaign monitoring for an architecture and interior design client, bringing performance metrics into a single dashboard to guide budget and strategy decisions."
     },
-    chartHeights: [35, 52, 74, 65, 92, 81],
-    chartLabel: { pt: "Campanhas & Mídia Paga", en: "Paid Media Campaigns" },
+    highlight: {
+      pt: "Resultado: a campanha B teve CTR de 0,91% contra 0,50%, CPC de R$ 9,64 contra R$ 15,59 e conversão lead/reunião de 36,36% contra 12,50%. A campanha A foi pausada.",
+      en: "Result: campaign B reached 0.91% CTR vs 0.50%, R$ 9.64 CPC vs R$ 15.59, and 36.36% lead-to-meeting conversion vs 12.50%. Campaign A was paused."
+    },
+    sections: [
+      {
+        heading: { pt: "Problema", en: "Problem" },
+        text: {
+          pt: "O cliente não tinha visibilidade clara do desempenho das campanhas em tempo real, o que dificultava decidir onde alocar verba e quais públicos respondiam melhor.",
+          en: "The client lacked clear, real-time visibility into campaign performance, which made it hard to allocate budget and identify the most responsive audiences."
+        }
+      },
+      {
+        heading: { pt: "Solução", en: "Solution" },
+        text: {
+          pt: "Dashboard interativo em Power BI com três abas: visão geral, detalhamento por campanha e comparativo A/B.",
+          en: "Interactive Power BI dashboard with three tabs: overview, campaign breakdown and A/B comparison."
+        }
+      },
+      {
+        heading: { pt: "Resultado", en: "Outcome" },
+        text: {
+          pt: "O painel mostrou que a campanha A, voltada a um público específico, gerava leads mais caros e tinha as demais métricas abaixo da campanha B (CTR de 0,50% contra 0,91%, CPC de R$ 15,59 contra R$ 9,64, conversão lead/reunião de 12,50% contra 36,36%). A decisão foi pausar a campanha A e concentrar a verba na B.",
+          en: "The dashboard showed that campaign A, aimed at a specific audience, produced more expensive leads and underperformed campaign B on the other metrics (CTR 0.50% vs 0.91%, CPC R$ 15.59 vs R$ 9.64, lead-to-meeting conversion 12.50% vs 36.36%). Campaign A was paused and budget was focused on B."
+        }
+      }
+    ],
     analyses: {
       pt: [
-        "Consolidação e tratamento de bases de campanhas de mídia paga",
-        "Acompanhamento de métricas de performance para avaliação de resultados",
-        "Visão gerencial para comparação rápida entre campanhas e períodos"
+        "Funil completo: impressões, alcance, cliques, leads, reuniões e vendas",
+        "Eficiência: CTR, CPC, CPM, ROAS, CPR Lead e CPR Reunião",
+        "Segmentação por faixa etária",
+        "Comparativo A/B entre campanhas"
       ],
       en: [
-        "Consolidation and cleaning of paid media campaign datasets",
-        "Monitoring performance metrics to evaluate campaign efficiency",
-        "Executive view for quick comparison across campaigns and periods"
+        "Full funnel: impressions, reach, clicks, leads, meetings and sales",
+        "Efficiency: CTR, CPC, CPM, ROAS, cost per lead and cost per meeting",
+        "Segmentation by age group",
+        "A/B comparison between campaigns"
       ]
     },
     learnings: {
       pt: [
-        "Padronização e tratamento prévio dos dados antes da camada visual",
-        "Conexão entre visão estratégica de Marketing e indicadores analíticos de BI"
+        "Tratamento e padronização dos dados antes da camada visual",
+        "Transformar métricas de mídia em uma decisão concreta de verba"
       ],
       en: [
-        "Standardizing and cleaning raw data before building visual layers",
-        "Bridging strategic Marketing background with structured BI metrics"
+        "Cleaning and standardizing data before the visual layer",
+        "Turning media metrics into a concrete budget decision"
       ]
     },
-    tags: ["Microsoft Power BI", "Tratamento de Dados", "Mídia Paga", "KPIs"],
+    tags: ["Power BI", "Excel", "Meta Ads", "Teste A/B"],
     repoUrl: "https://github.com/thierryheld"
   }
 ];
@@ -306,17 +340,14 @@ function renderProjects() {
   if (!grid) return;
 
   grid.innerHTML = PROJECTS.map((project) => {
-    const bars = project.chartHeights
-      .map((h) => `<div class="chart-bar" style="height:${h}%"></div>`)
-      .join("");
-    const highlights = project.analyses[currentLang]
-      .slice(0, 3)
-      .map((item) => `<li>${item}</li>`)
-      .join("");
     const tags = project.tags.map((t) => `<span class="tag">${t}</span>`).join("");
 
     return `
       <article class="card project-card">
+        <button type="button" class="project-thumb" data-open-project="${project.id}" aria-label="${project.title[currentLang]}">
+          <img src="${project.image}" alt="${project.title[currentLang]}" loading="lazy" />
+        </button>
+        <div class="project-card__body">
 
         <div class="project-card__meta">
           <span class="mono-tag">${project.category}</span>
@@ -326,7 +357,7 @@ function renderProjects() {
         <h3>${project.title[currentLang]}</h3>
         <p>${project.summary[currentLang]}</p>
 
-        <ul class="project-card__highlights">${highlights}</ul>
+        <p class="project-card__highlight">${project.highlight[currentLang]}</p>
         <div class="tag-row">${tags}</div>
 
         <div class="project-card__actions">
@@ -336,6 +367,7 @@ function renderProjects() {
           <a href="${project.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm">
             ${I18N[currentLang]["projects.codeBtn"]}
           </a>
+        </div>
         </div>
       </article>
     `;
@@ -350,6 +382,12 @@ function openProjectModal(projectId) {
   document.getElementById("modal-period").textContent = `${project.category} • ${project.period[currentLang]}`;
   document.getElementById("modal-title").textContent = project.title[currentLang];
   document.getElementById("modal-summary").textContent = project.summary[currentLang];
+  const modalImg = document.getElementById("modal-image");
+  modalImg.src = project.image;
+  modalImg.alt = project.title[currentLang];
+  document.getElementById("modal-sections").innerHTML = project.sections
+    .map((s) => `<div class="modal__section"><h4>${s.heading[currentLang]}</h4><p>${s.text[currentLang]}</p></div>`)
+    .join("");
   document.getElementById("modal-analyses-heading").textContent = I18N[currentLang]["projects.analysesHeading"];
   document.getElementById("modal-learnings-heading").textContent = I18N[currentLang]["projects.learningsHeading"];
 
@@ -417,18 +455,7 @@ function setupSkillFilters() {
 }
 
 function setupThemeToggle() {
-  const savedTheme = localStorage.getItem("portfolio-theme") || "light";
-  document.documentElement.setAttribute("data-theme", savedTheme);
-
-  const toggle = document.getElementById("theme-toggle");
-  if (!toggle) return;
-
-  toggle.addEventListener("click", () => {
-    const current = document.documentElement.getAttribute("data-theme");
-    const next = current === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("portfolio-theme", next);
-  });
+  document.documentElement.setAttribute("data-theme", "dark");
 }
 
 function setupMobileMenu() {

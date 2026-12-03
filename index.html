@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -32,12 +32,7 @@
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
-        <a href="#sobre" data-i18n="nav.about">Sobre</a>
-        <a href="#competencias" data-i18n="nav.skills">Competências</a>
         <a href="#projetos" data-i18n="nav.projects">Projetos</a>
-        <a href="#experiencia" data-i18n="nav.experience">Experiência</a>
-        <a href="#formacao" data-i18n="nav.education">Formação</a>
-        <a href="#contato" data-i18n="nav.contact">Contato</a>
       </nav>
 
       <div class="navbar__actions">
@@ -50,34 +45,6 @@
         >
           <span id="lang-label">EN</span>
         </button>
-
-        <button
-          type="button"
-          class="icon-btn"
-          id="theme-toggle"
-          aria-label="Alternar tema claro ou escuro"
-          title="Alternar tema"
-        >
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-
-        <button
-          type="button"
-          class="icon-btn menu-toggle"
-          id="menu-toggle"
-          aria-label="Abrir menu"
-          aria-expanded="false"
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-        </button>
       </div>
     </div>
   </header>
@@ -86,6 +53,10 @@
     <!-- HERO -->
     <section class="hero section">
       <div class="container hero__grid">
+        <div class="hero__photo">
+          <img src="assets/thierry.jpg" alt="Foto de Thierry Held" width="400" height="400" />
+        </div>
+
         <div class="hero__content">
           <div class="status-pill">
             <span class="status-pill__dot"></span>
@@ -147,179 +118,6 @@
             </span>
           </div>
         </div>
-
-        <aside class="hero-card" aria-label="Resumo analítico do perfil">
-          <div class="hero-card__header" data-i18n="hero.cardStatus">Em resumo</div>
-
-          <div class="kpi-grid">
-            <div class="kpi-box">
-              <span class="kpi-box__label" data-i18n="hero.kpi1Label">Vivência Corporativa</span>
-              <strong class="kpi-box__value">Bradesco</strong>
-              <span class="kpi-box__sub" data-i18n="hero.kpi1Sub">2015 – 2025 • Contratos & Estratégia</span>
-            </div>
-            <div class="kpi-box">
-              <span class="kpi-box__label" data-i18n="hero.kpi2Label">Graduação 1</span>
-              <strong class="kpi-box__value">USP</strong>
-              <span class="kpi-box__sub" data-i18n="hero.kpi2Sub">Bacharelado em Marketing</span>
-            </div>
-            <div class="kpi-box">
-              <span class="kpi-box__label" data-i18n="hero.kpi3Label">Graduação 2</span>
-              <strong class="kpi-box__value">USJT</strong>
-              <span class="kpi-box__sub" data-i18n="hero.kpi3Sub">Ciência da Computação (2025–2028)</span>
-            </div>
-            <div class="kpi-box">
-              <span class="kpi-box__label" data-i18n="hero.kpi4Label">Foco Técnico</span>
-              <strong class="kpi-box__value">BI & Dados</strong>
-              <span class="kpi-box__sub">SQL • Power BI • Python • ETL</span>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- SOBRE -->
-    <section class="section" id="sobre">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="about.eyebrow">01 / Perfil</span>
-          <h2 class="section-title" data-i18n="about.title">Sobre mim</h2>
-          <p class="section-subtitle" data-i18n="about.subtitle">
-            Visão de negócio construída no mercado financeiro aliada à base técnica em Ciência da Computação e Dados.
-          </p>
-        </div>
-
-        <div class="about-grid">
-          <div class="card about-main">
-            <p data-i18n="about.p1">
-              Sou graduando em Ciência da Computação pela Universidade São Judas Tadeu e formado em Marketing pela Universidade de São Paulo (USP). Estou em transição de carreira para a área de Dados, buscando minha primeira oportunidade de estágio em Análise de Dados, Business Intelligence (BI) ou Engenharia de Dados.
-            </p>
-            <p data-i18n="about.p2">
-              Durante minha trajetória no Bradesco, atuei com gestão de ciclo de vida de contratos, acompanhamento de parcerias estratégicas (Naming Rights) e processos operacionais, desenvolvendo forte visão analítica, organização de informações e foco em tomada de decisão.
-            </p>
-            <p data-i18n="about.p3">
-              Hoje concentro meus estudos e projetos práticos em modelagem dimensional, tratamento e visualização de dados, além de aprofundar conhecimentos em Inteligência Artificial e ambientes Cloud.
-            </p>
-          </div>
-
-          <div class="about-pillars">
-            <article class="card pillar-card">
-              <div class="pillar-card__icon">01</div>
-              <div>
-                <h3 data-i18n="about.pillar1Title">Negócios + Computação</h3>
-                <p data-i18n="about.pillar1Desc">
-                  Base quantitativa e estratégica pela USP combinada à formação técnica em algoritmos, arquitetura e soluções escaláveis na USJT.
-                </p>
-              </div>
-            </article>
-
-            <article class="card pillar-card">
-              <div class="pillar-card__icon">02</div>
-              <div>
-                <h3 data-i18n="about.pillar2Title">Storytelling com Dados</h3>
-                <p data-i18n="about.pillar2Desc">
-                  Construção de dashboards orientados à decisão ("menos é mais"), com métricas claras, modelagem Star Schema e DAX.
-                </p>
-              </div>
-            </article>
-
-            <article class="card pillar-card">
-              <div class="pillar-card__icon">03</div>
-              <div>
-                <h3 data-i18n="about.pillar3Title">Qualidade & Pipeline</h3>
-                <p data-i18n="about.pillar3Desc">
-                  Limpeza, tratamento e validação com SQL Server, Python (pandas), Power Query e fundamentos de ETL/ELT.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMPETENCIAS -->
-    <section class="section" id="competencias">
-      <div class="container">
-        <div class="section-header section-header--row">
-          <div>
-            <span class="section-eyebrow" data-i18n="skills.eyebrow">02 / Stack Técnica</span>
-            <h2 class="section-title" data-i18n="skills.title">Competências & Ferramentas</h2>
-          </div>
-
-          <div class="filter-tabs" role="tablist" aria-label="Filtrar competências">
-            <button type="button" class="filter-tab is-active" data-skill-filter="all" data-i18n="skills.filterAll">Todas</button>
-            <button type="button" class="filter-tab" data-skill-filter="bi" data-i18n="skills.filterBi">BI & Visualização</button>
-            <button type="button" class="filter-tab" data-skill-filter="data" data-i18n="skills.filterData">SQL & Python</button>
-            <button type="button" class="filter-tab" data-skill-filter="ops" data-i18n="skills.filterOps">Planilhas & Automação</button>
-          </div>
-        </div>
-
-        <div class="skills-grid" id="skills-grid">
-          <article class="card skill-card" data-category="data">
-            <div class="skill-card__top">
-              <span class="skill-badge">SQL</span>
-              <span class="skill-card__tag" data-i18n="skills.tagDb">Bancos de Dados</span>
-            </div>
-            <h3>SQL Server & Modelagem</h3>
-            <p data-i18n="skills.sqlDesc">
-              Consultas analíticas, tratamento, limpeza, qualidade e modelagem de bancos de dados relacionais.
-            </p>
-          </article>
-
-          <article class="card skill-card" data-category="bi">
-            <div class="skill-card__top">
-              <span class="skill-badge">Power BI</span>
-              <span class="skill-card__tag">BI & DAX</span>
-            </div>
-            <h3>Microsoft Power BI</h3>
-            <p data-i18n="skills.pbiDesc">
-              Desenvolvimento de dashboards gerenciais, ETL com Power Query, modelagem dimensional (Star Schema), relacionamentos e criação de medidas em DAX.
-            </p>
-          </article>
-
-          <article class="card skill-card" data-category="bi">
-            <div class="skill-card__top">
-              <span class="skill-badge">Looker</span>
-              <span class="skill-card__tag" data-i18n="skills.tagReporting">Relatórios</span>
-            </div>
-            <h3>Looker Studio</h3>
-            <p data-i18n="skills.lookerDesc">
-              Integração com fontes de dados (Google Planilhas e relatórios de mídia), criação de campos calculados e filtros dinâmicos.
-            </p>
-          </article>
-
-          <article class="card skill-card" data-category="data">
-            <div class="skill-card__top">
-              <span class="skill-badge">Python</span>
-              <span class="skill-card__tag">EDA & pandas</span>
-            </div>
-            <h3>Python para Dados</h3>
-            <p data-i18n="skills.pythonDesc">
-              Manipulação, limpeza e análise exploratória de dados (EDA) utilizando a biblioteca pandas.
-            </p>
-          </article>
-
-          <article class="card skill-card" data-category="ops">
-            <div class="skill-card__top">
-              <span class="skill-badge">Excel</span>
-              <span class="skill-card__tag" data-i18n="skills.tagIndicators">Indicadores</span>
-            </div>
-            <h3>Microsoft Excel</h3>
-            <p data-i18n="skills.excelDesc">
-              Tabelas dinâmicas, funções lógicas e de busca (SE, PROCV), validação de dados, formatação condicional e cálculo de indicadores.
-            </p>
-          </article>
-
-          <article class="card skill-card" data-category="ops data">
-            <div class="skill-card__top">
-              <span class="skill-badge">ETL / ELT</span>
-              <span class="skill-card__tag" data-i18n="skills.tagEng">Arquitetura & Fluxos</span>
-            </div>
-            <h3 data-i18n="skills.etlTitle">Engenharia de Dados & Automação</h3>
-            <p data-i18n="skills.etlDesc">
-              Fundamentos de processos ETL/ELT, arquitetura de dados e automação de rotinas com Microsoft Power Automate.
-            </p>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -335,217 +133,6 @@
         </div>
 
         <div class="projects-grid" id="projects-grid"></div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCIA -->
-    <section class="section" id="experiencia">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="exp.eyebrow">04 / Trajetória Corporativa</span>
-          <h2 class="section-title" data-i18n="exp.title">Experiência Profissional</h2>
-          <p class="section-subtitle" data-i18n="exp.subtitle">
-            Mais de 8 anos de atuação no Bradesco com foco em gestão contratual, parcerias estratégicas e processos.
-          </p>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item card">
-            <div class="timeline-item__marker"></div>
-            <div class="timeline-item__header">
-              <div>
-                <span class="company-chip">Bradesco</span>
-                <h3 data-i18n="exp.role1Title">Analista de Marketing</h3>
-              </div>
-              <div class="timeline-item__meta">
-                <span data-i18n="exp.role1Date">dez. de 2018 – jul. de 2025 · 6 anos 8 meses</span>
-                <span>São Paulo e Região • Tempo integral</span>
-              </div>
-            </div>
-            <p data-i18n="exp.role1Desc">
-              Gestão do ciclo de vida de contratos: controle de vigências, renovações, assinaturas, aditivos e prazos contratuais, garantindo conformidade e suporte às frentes estratégicas de marketing.
-            </p>
-            <div class="tag-row">
-              <span class="tag" data-i18n="exp.tagContract">Gestão de Contratos</span>
-              <span class="tag" data-i18n="exp.tagStrategy">Estratégia de Marketing</span>
-              <span class="tag">Microsoft Power Automate</span>
-            </div>
-          </article>
-
-          <article class="timeline-item card">
-            <div class="timeline-item__marker"></div>
-            <div class="timeline-item__header">
-              <div>
-                <span class="company-chip">Bradesco</span>
-                <h3 data-i18n="exp.role2Title">Estagiário — Naming Rights</h3>
-              </div>
-              <div class="timeline-item__meta">
-                <span data-i18n="exp.role2Date">mai. de 2017 – dez. de 2018 · 1 ano 8 meses</span>
-                <span>São Paulo e Região • Estágio</span>
-              </div>
-            </div>
-            <p data-i18n="exp.role2Desc">
-              Acompanhamento dos projetos de Naming Rights, monitoramento de contrapartidas contratuais e pesquisa de viabilidade de parcerias estratégicas.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Naming Rights</span>
-              <span class="tag" data-i18n="exp.tagBanking">Serviços Bancários</span>
-              <span class="tag">Microsoft PowerPoint</span>
-            </div>
-          </article>
-
-          <article class="timeline-item card">
-            <div class="timeline-item__marker"></div>
-            <div class="timeline-item__header">
-              <div>
-                <span class="company-chip">Bradesco</span>
-                <h3 data-i18n="exp.role3Title">Jovem Aprendiz</h3>
-              </div>
-              <div class="timeline-item__meta">
-                <span data-i18n="exp.role3Date">jan. de 2015 – mai. de 2016 · 1 ano 5 meses</span>
-                <span>São Paulo e Região • Aprendiz</span>
-              </div>
-            </div>
-            <p data-i18n="exp.role3Desc">
-              Apoio em atividades administrativas e operacionais no ambiente corporativo bancário.
-            </p>
-            <div class="tag-row">
-              <span class="tag" data-i18n="exp.tagOps">Rotinas Administrativas</span>
-              <span class="tag" data-i18n="exp.tagBanking2">Serviços Bancários</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- FORMACAO, CERTIFICACOES E IDIOMAS -->
-    <section class="section" id="formacao">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow" data-i18n="edu.eyebrow">05 / Base Acadêmica & Contínua</span>
-          <h2 class="section-title" data-i18n="edu.title">Formação, Certificações & Idiomas</h2>
-        </div>
-
-        <div class="edu-layout">
-          <div class="edu-col">
-            <h3 class="subsection-title" data-i18n="edu.academicTitle">Formação Acadêmica</h3>
-
-            <article class="card edu-card">
-              <div class="edu-card__head">
-                <span class="edu-badge">USJT</span>
-                <span class="edu-date">fev. 2025 – dez. 2028</span>
-              </div>
-              <h4>Universidade São Judas Tadeu</h4>
-              <p class="edu-degree" data-i18n="edu.usjtDegree">Bacharelado em Ciência da Computação</p>
-              <p class="edu-desc" data-i18n="edu.usjtDesc">
-                Formação sólida e prática (3.600h) focada no desenvolvimento de soluções escaláveis, arquitetura de software, análise de dados e automação de processos.
-              </p>
-            </article>
-
-            <article class="card edu-card">
-              <div class="edu-card__head">
-                <span class="edu-badge">USP</span>
-                <span class="edu-date">2014 – 2018</span>
-              </div>
-              <h4>Universidade de São Paulo</h4>
-              <p class="edu-degree" data-i18n="edu.uspDegree">Bacharelado em Marketing</p>
-              <p class="edu-desc" data-i18n="edu.uspDesc">
-                Formação analítica e quantitativa (estatística, economia, finanças, lógica matemática e administração) aliada à visão estratégica e comportamento do consumidor.
-              </p>
-            </article>
-          </div>
-
-          <div class="edu-col">
-            <h3 class="subsection-title" data-i18n="edu.certsTitle">Licenças, Certificações & Cursos</h3>
-
-            <div class="cert-list">
-              <article class="card cert-card">
-                <div class="cert-card__meta">
-                  <span class="cert-issuer">Alura</span>
-                  <span class="cert-date">abr. 2026</span>
-                </div>
-                <h4>Power BI + SQL Server</h4>
-                <p data-i18n="edu.cert1Desc">Análise de dados, modelagem e integração entre SQL Server e Microsoft Power BI.</p>
-              </article>
-
-              <article class="card cert-card">
-                <div class="cert-card__meta">
-                  <span class="cert-issuer">Udemy</span>
-                  <span class="cert-date">abr. 2026</span>
-                </div>
-                <h4>Banco de Dados SQL do Zero ao Avançado + Projetos Reais</h4>
-                <p data-i18n="edu.cert2Desc">Análise de dados, modelagem relacional e fundamentos de ETL (Extração, Transformação e Carregamento).</p>
-              </article>
-
-              <article class="card cert-card">
-                <div class="cert-card__meta">
-                  <span class="cert-issuer" data-i18n="edu.courseLabel">Curso</span>
-                  <span class="cert-date">Python & SQL</span>
-                </div>
-                <h4>(IRM) Banco de dados e SQL para ciência de dados com Python</h4>
-              </article>
-
-              <article class="card cert-card">
-                <div class="cert-card__meta">
-                  <span class="cert-issuer">Microsoft</span>
-                  <span class="cert-date">Power BI</span>
-                </div>
-                <h4>Análise de dados com Power BI</h4>
-              </article>
-            </div>
-
-            <h3 class="subsection-title subsection-title--spaced" data-i18n="edu.langTitle">Idiomas</h3>
-            <div class="lang-grid">
-              <div class="card lang-card">
-                <strong data-i18n="edu.pt">Português</strong>
-                <span data-i18n="edu.ptLevel">Nativo</span>
-              </div>
-              <div class="card lang-card">
-                <strong data-i18n="edu.en">Inglês</strong>
-                <span data-i18n="edu.enLevel">Intermediário</span>
-              </div>
-              <div class="card lang-card">
-                <strong data-i18n="edu.es">Espanhol</strong>
-                <span data-i18n="edu.esLevel">Básico</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTATO -->
-    <section class="section" id="contato">
-      <div class="container">
-        <div class="card contact-banner">
-          <div>
-            <span class="section-eyebrow" data-i18n="contact.eyebrow">06 / Vamos conversar</span>
-            <h2 class="section-title" data-i18n="contact.title">Pronto para somar no seu time de Dados</h2>
-            <p class="contact-banner__desc" data-i18n="contact.desc">
-              Busco oportunidades de estágio em Análise de Dados, BI ou Engenharia de Dados em São Paulo (Presencial, Híbrido ou Remoto).
-            </p>
-          </div>
-
-          <div class="contact-banner__actions">
-            <a
-              href="https://www.linkedin.com/in/thierryoliveiraheld/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--primary"
-            >
-              <span data-i18n="contact.linkedinCta">Conectar no LinkedIn</span>
-            </a>
-            <a
-              href="https://github.com/thierryheld"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--secondary"
-              id="contact-github-link"
-            >
-              <span data-i18n="contact.githubCta">Explorar GitHub</span>
-            </a>
-          </div>
-        </div>
       </div>
     </section>
   </main>
@@ -564,6 +151,8 @@
       <span class="mono-tag" id="modal-period"></span>
       <h3 class="modal__title" id="modal-title"></h3>
       <p class="modal__summary" id="modal-summary"></p>
+      <img class="modal__image" id="modal-image" src="" alt="" />
+      <div id="modal-sections"></div>
 
       <div class="modal__columns">
         <div>
