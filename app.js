@@ -104,7 +104,7 @@ const I18N = {
     "hero.headline": "Análise de Dados • Business Intelligence (BI) • SQL • Python • Power BI • Excel",
     "hero.summary": "Graduando em Ciência da Computação (USJT) e formado em Marketing pela USP, unindo mais de 8 anos de vivência corporativa no Bradesco à modelagem de dados, ETL, dashboards gerenciais e análise exploratória.",
     "hero.ctaProjects": "Ver Projetos",
-    "hero.cardStatus": "Em transição para Dados",
+    "hero.cardStatus": "Em resumo",
     "hero.kpi1Label": "Vivência Corporativa",
     "hero.kpi1Sub": "2015 – 2025 • Contratos & Estratégia",
     "hero.kpi2Label": "Graduação 1",
@@ -112,7 +112,7 @@ const I18N = {
     "hero.kpi3Label": "Graduação 2",
     "hero.kpi3Sub": "Ciência da Computação (2025–2028)",
     "hero.kpi4Label": "Foco Técnico",
-    "about.eyebrow": "01 / Perfil",
+    "about.eyebrow": "Perfil",
     "about.title": "Sobre mim",
     "about.subtitle": "Visão de negócio construída no mercado financeiro aliada à base técnica em Ciência da Computação e Dados.",
     "about.p1": "Sou graduando em Ciência da Computação pela Universidade São Judas Tadeu e formado em Marketing pela Universidade de São Paulo (USP). Estou em transição de carreira para a área de Dados, buscando minha primeira oportunidade de estágio em Análise de Dados, Business Intelligence (BI) ou Engenharia de Dados.",
@@ -124,7 +124,7 @@ const I18N = {
     "about.pillar2Desc": "Construção de dashboards orientados à decisão ('menos é mais'), com métricas claras, modelagem Star Schema e DAX.",
     "about.pillar3Title": "Qualidade & Pipeline",
     "about.pillar3Desc": "Limpeza, tratamento e validação com SQL Server, Python (pandas), Power Query e fundamentos de ETL/ELT.",
-    "skills.eyebrow": "02 / Stack Técnica",
+    "skills.eyebrow": "Stack Técnica",
     "skills.title": "Competências & Ferramentas",
     "skills.filterAll": "Todas",
     "skills.filterBi": "BI & Visualização",
@@ -141,14 +141,14 @@ const I18N = {
     "skills.tagEng": "Arquitetura & Fluxos",
     "skills.etlTitle": "Engenharia de Dados & Automação",
     "skills.etlDesc": "Fundamentos de processos ETL/ELT, arquitetura de dados e automação de rotinas com Microsoft Power Automate.",
-    "projects.eyebrow": "03 / Portfólio Prático",
+    "projects.eyebrow": "Portfólio Prático",
     "projects.title": "Projetos em Destaque",
     "projects.subtitle": "Estudos aplicados em Business Intelligence com foco em modelagem, tratamento de dados e tomada de decisão.",
     "projects.detailsBtn": "Ver detalhes",
     "projects.codeBtn": "GitHub",
     "projects.analysesHeading": "Principais análises",
     "projects.learningsHeading": "Principais aprendizados",
-    "exp.eyebrow": "04 / Trajetória Corporativa",
+    "exp.eyebrow": "Trajetória Corporativa",
     "exp.title": "Experiência Profissional",
     "exp.subtitle": "Mais de 8 anos de atuação no Bradesco com foco em gestão contratual, parcerias estratégicas e processos.",
     "exp.role1Title": "Analista de Marketing",
@@ -165,7 +165,7 @@ const I18N = {
     "exp.role3Desc": "Apoio em atividades administrativas e operacionais no ambiente corporativo bancário.",
     "exp.tagOps": "Rotinas Administrativas",
     "exp.tagBanking2": "Serviços Bancários",
-    "edu.eyebrow": "05 / Base Acadêmica & Contínua",
+    "edu.eyebrow": "Base Acadêmica & Contínua",
     "edu.title": "Formação, Certificações & Idiomas",
     "edu.academicTitle": "Formação Acadêmica",
     "edu.usjtDegree": "Bacharelado em Ciência da Computação",
@@ -183,7 +183,7 @@ const I18N = {
     "edu.enLevel": "Intermediário",
     "edu.es": "Espanhol",
     "edu.esLevel": "Básico",
-    "contact.eyebrow": "06 / Vamos conversar",
+    "contact.eyebrow": "Vamos conversar",
     "contact.title": "Pronto para somar no seu time de Dados",
     "contact.desc": "Busco oportunidades de estágio em Análise de Dados, BI ou Engenharia de Dados em São Paulo (Presencial, Híbrido ou Remoto).",
     "contact.linkedinCta": "Conectar no LinkedIn",
@@ -203,7 +203,7 @@ const I18N = {
     "hero.headline": "Data Analytics • Business Intelligence (BI) • SQL • Python • Power BI • Excel",
     "hero.summary": "Computer Science undergraduate (USJT) and Marketing graduate from USP, combining 8+ years of corporate experience at Bradesco with data modeling, ETL, executive dashboards, and exploratory analysis.",
     "hero.ctaProjects": "View Projects",
-    "hero.cardStatus": "Transitioning into Data",
+    "hero.cardStatus": "At a glance",
     "hero.kpi1Label": "Corporate Track",
     "hero.kpi1Sub": "2015 – 2025 • Contracts & Strategy",
     "hero.kpi2Label": "Degree 1",
@@ -211,7 +211,7 @@ const I18N = {
     "hero.kpi3Label": "Degree 2",
     "hero.kpi3Sub": "Computer Science (2025–2028)",
     "hero.kpi4Label": "Tech Focus",
-    "about.eyebrow": "01 / Profile",
+    "about.eyebrow": "Profile",
     "about.title": "About me",
     "about.subtitle": "Business acumen built in the financial sector combined with a Computer Science and Data foundation.",
     "about.p1": "I am a Computer Science undergraduate at Universidade São Judas Tadeu and hold a Marketing degree from the University of São Paulo (USP). I am transitioning into Data and seeking my first internship opportunity in Data Analytics, Business Intelligence (BI), or Data Engineering.",
@@ -223,7 +223,7 @@ const I18N = {
     "about.pillar2Desc": "Decision-oriented dashboards ('less is more') with clear KPIs, Star Schema modeling, and DAX measures.",
     "about.pillar3Title": "Quality & Pipelines",
     "about.pillar3Desc": "Data cleaning, transformation, and validation using SQL Server, Python (pandas), Power Query, and ETL/ELT fundamentals.",
-    "skills.eyebrow": "02 / Tech Stack",
+    "skills.eyebrow": "Tech Stack",
     "skills.title": "Skills & Tools",
     "skills.filterAll": "All",
     "skills.filterBi": "BI & Visualization",
@@ -240,14 +240,14 @@ const I18N = {
     "skills.tagEng": "Architecture & Flows",
     "skills.etlTitle": "Data Engineering & Automation",
     "skills.etlDesc": "ETL/ELT process fundamentals, data architecture, and workflow automation with Microsoft Power Automate.",
-    "projects.eyebrow": "03 / Hands-on Work",
+    "projects.eyebrow": "Hands-on Work",
     "projects.title": "Featured Projects",
     "projects.subtitle": "Applied Business Intelligence case studies focused on data modeling, cleaning, and decision-making.",
     "projects.detailsBtn": "View details",
     "projects.codeBtn": "GitHub",
     "projects.analysesHeading": "Key analyses",
     "projects.learningsHeading": "Key takeaways",
-    "exp.eyebrow": "04 / Corporate Experience",
+    "exp.eyebrow": "Corporate Experience",
     "exp.title": "Work Experience",
     "exp.subtitle": "Over 8 years at Bradesco working on contract lifecycle management, strategic partnerships, and operations.",
     "exp.role1Title": "Marketing Analyst",
@@ -264,7 +264,7 @@ const I18N = {
     "exp.role3Desc": "Supported administrative and operational routines in a corporate banking environment.",
     "exp.tagOps": "Operations",
     "exp.tagBanking2": "Banking Services",
-    "edu.eyebrow": "05 / Academic & Continuous Learning",
+    "edu.eyebrow": "Academic & Continuous Learning",
     "edu.title": "Education, Certifications & Languages",
     "edu.academicTitle": "Education",
     "edu.usjtDegree": "B.S. in Computer Science",
@@ -282,7 +282,7 @@ const I18N = {
     "edu.enLevel": "Intermediate",
     "edu.es": "Spanish",
     "edu.esLevel": "Basic",
-    "contact.eyebrow": "06 / Let's connect",
+    "contact.eyebrow": "Let's connect",
     "contact.title": "Ready to contribute to your Data team",
     "contact.desc": "Seeking internship opportunities in Data Analytics, BI, or Data Engineering in São Paulo (On-site, Hybrid, or Remote).",
     "contact.linkedinCta": "Connect on LinkedIn",
@@ -317,16 +317,10 @@ function renderProjects() {
 
     return `
       <article class="card project-card">
-        <div class="project-visual" aria-hidden="true">
-          <div class="project-visual__header">
-            <span>${project.chartLabel[currentLang]}</span>
-            <span>${project.period[currentLang]}</span>
-          </div>
-          <div class="chart-bars">${bars}</div>
-        </div>
 
         <div class="project-card__meta">
           <span class="mono-tag">${project.category}</span>
+          <span>${project.period[currentLang]}</span>
         </div>
 
         <h3>${project.title[currentLang]}</h3>
@@ -423,7 +417,7 @@ function setupSkillFilters() {
 }
 
 function setupThemeToggle() {
-  const savedTheme = localStorage.getItem("portfolio-theme") || "dark";
+  const savedTheme = localStorage.getItem("portfolio-theme") || "light";
   document.documentElement.setAttribute("data-theme", savedTheme);
 
   const toggle = document.getElementById("theme-toggle");
